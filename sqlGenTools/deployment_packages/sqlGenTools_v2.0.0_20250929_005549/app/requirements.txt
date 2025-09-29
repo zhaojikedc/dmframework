@@ -1,0 +1,34 @@
+# Vanna SQL生成工具依赖 - 修复版本
+# 移除重复依赖，优化包列表
+
+# AI模型接口
+openai>=1.3.0
+anthropic>=0.3.11
+tiktoken>=0.5.1
+
+# 向量数据库
+chromadb>=0.4.15
+
+# Web框架
+streamlit>=1.28.0
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+
+# 数据处理
+pandas>=2.0.0
+openpyxl>=3.1.0
+
+# 数据库ORM
+sqlalchemy>=2.0.0
+
+# 工具库
+pydantic>=2.0.0
+requests>=2.31.0
+python-dotenv>=1.0.0
+PyYAML>=6.0.0
+
+# 可选依赖（如不需要可删除）
+plotly>=5.17.0            # 数据可视化
+psycopg2-binary>=2.9.0    # PostgreSQL支持
+pymysql>=1.1.0            # MySQL支持
+psutil>=5.9.0             # 系统监控（API状态接口需要）

@@ -1,0 +1,6 @@
+文件名: sqlGenTools_Final_v2.1.0_20250929_020545.zip
+大小: 19.9MB
+SHA256: 62f8e038ef3b5185217c123868fecba2fe786a155ee88bf3d3b3992937360335
+创建时间: 2025-09-29 02:05:50
+版本: sqlGenTools v2.1.0
+Python版本: 3.12.6

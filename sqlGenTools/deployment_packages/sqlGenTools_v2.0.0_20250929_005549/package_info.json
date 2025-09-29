@@ -1,0 +1,28 @@
+{
+  "name": "sqlGenTools",
+  "version": "2.0.0",
+  "build_time": "2025-09-29T00:55:49.415693",
+  "description": "智能SQL生成工具 - 生产环境部署包",
+  "features": [
+    "自然语言转SQL",
+    "多AI模型支持",
+    "向量搜索增强",
+    "Web界面",
+    "REST API服务",
+    "批量处理",
+    "企业级部署"
+  ],
+  "requirements": {
+    "python": ">=3.8",
+    "platform": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ]
+  },
+  "services": {
+    "web": "http://localhost:8501",
+    "api": "http://localhost:8000",
+    "docs": "http://localhost:8000/docs"
+  }
+}
